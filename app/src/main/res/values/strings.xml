@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">virtual-location</string>
+    <string name="startMockText">启动模拟</string>
+</resources>
